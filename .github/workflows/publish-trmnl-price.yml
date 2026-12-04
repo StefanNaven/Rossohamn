@@ -1,0 +1,66 @@
+name: Publish TRMNL price feed
+
+on:
+  push:
+    branches: [main]
+    paths:
+      - '.github/workflows/publish-trmnl-price.yml'
+      - 'scripts/export-trmnl-price.js'
+      - 'assets/js/core.js'
+      - 'assets/js/energy.js'
+      - 'config/energy.json'
+      - 'spotprices/api/today.json'
+      - 'spotprices/api/tomorrow.json'
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: trmnl-price-feed
+  cancel-in-progress: false
+
+jobs:
+  publish:
+    if: github.ref == 'refs/heads/main'
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+      - name: Calculate retail electricity prices
+        run: node scripts/export-trmnl-price.js
+      - name: Update the TRMNL data branch
+        shell: sh
+        env:
+          GIT_AUTHOR_NAME: github-actions[bot]
+          GIT_AUTHOR_EMAIL: 41898282+github-actions[bot]@users.noreply.github.com
+          GIT_COMMITTER_NAME: github-actions[bot]
+          GIT_COMMITTER_EMAIL: 41898282+github-actions[bot]@users.noreply.github.com
+        run: |
+          branch_ref=refs/heads/trmnl-prices
+          set --
+          previous_tree=
+          if git ls-remote --exit-code --heads origin "$branch_ref" > /dev/null; then
+            git fetch --no-tags --depth=1 origin "$branch_ref"
+            set -- -p "$(git rev-parse FETCH_HEAD)"
+            previous_tree=$(git rev-parse 'FETCH_HEAD^{tree}')
+          else
+            status=$?
+            if [ "$status" -ne 2 ]; then
+              exit "$status"
+            fi
+          fi
+
+          blob=$(git hash-object -w spotprices/api/ditt-elpris.json)
+          tree=$(printf '100644 blob %s\tditt-elpris.json\n' "$blob" | git mktree)
+          if [ "$tree" = "$previous_tree" ]; then
+            echo 'Price feed is already up to date.'
+            exit 0
+          fi
+
+          commit=$(git commit-tree "$tree" "$@" -m 'Update TRMNL electricity prices')
+          git push origin "$commit:$branch_ref"
