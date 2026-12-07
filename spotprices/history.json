@@ -5,11 +5,11 @@
     "timeZone": "Europe/Stockholm",
     "eursek": 11.236,
     "eursekDate": "2026-12-04",
-    "updatedAt": "2026-12-07T10:00:06.716Z",
+    "updatedAt": "2026-12-07T12:30:25.912Z",
     "includesTransferFee": false,
     "request": {
-      "periodStart": "202612050700",
-      "periodEnd": "202612101300"
+      "periodStart": "202612050900",
+      "periodEnd": "202612101500"
     }
   },
   "days": {
