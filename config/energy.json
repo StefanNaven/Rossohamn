@@ -1,9 +1,9 @@
 {
   "schemaVersion": 1,
-  "supplierMarkupOreExVat": 3.32,
+  "supplierMarkupOreExVat": 5.96,
   "gridTransferOreIncVat": 26,
   "energyTaxOreIncVat": 45,
   "vatPercent": 25,
   "source": "Elhandelspåslag från Homey Logic. Övriga avgifter är konfigurerade exempelvärden.",
-  "updatedAt": "2026-12-01T14:15:29.119Z"
+  "updatedAt": "2026-12-08T06:52:30.269Z"
 }
