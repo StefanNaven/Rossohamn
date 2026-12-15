@@ -5,11 +5,11 @@
     "timeZone": "Europe/Stockholm",
     "eursek": 11.2915,
     "eursekDate": "2026-12-14",
-    "updatedAt": "2026-12-15T10:00:26.008Z",
+    "updatedAt": "2026-12-15T11:59:38.543Z",
     "includesTransferFee": false,
     "request": {
-      "periodStart": "202612130700",
-      "periodEnd": "202612181300"
+      "periodStart": "202612130800",
+      "periodEnd": "202612181400"
     }
   },
   "days": {
@@ -21881,6 +21881,8 @@
         "currency": "EUR",
         "unit": "MWH",
         "seriesStartUtc": "2026-12-12T23:00:00.000Z",
+        "curveType": "A03",
+        "seriesEndUtc": "2026-12-13T23:00:00.000Z",
         "pointsTotalInSeries": 96
       },
       "points": [
@@ -22559,7 +22561,7 @@
       ]
     },
     "2026-12-14": {
-      "present": 95,
+      "present": 96,
       "expected": 96,
       "resolutionMinutes": 15,
       "series": {
@@ -22568,6 +22570,8 @@
         "currency": "EUR",
         "unit": "MWH",
         "seriesStartUtc": "2026-12-13T23:00:00.000Z",
+        "curveType": "A03",
+        "seriesEndUtc": "2026-12-14T23:00:00.000Z",
         "pointsTotalInSeries": 95
       },
       "points": [
@@ -22914,7 +22918,13 @@
           "sekKwh": 3.102565,
           "oreKwh": 310.257
         },
-        null,
+        {
+          "utc": "2026-12-14T11:15:00.000Z",
+          "time": "12:15",
+          "eurMwh": 274.77,
+          "sekKwh": 3.102565,
+          "oreKwh": 310.257
+        },
         {
           "utc": "2026-12-14T11:30:00.000Z",
           "time": "12:30",
@@ -23240,7 +23250,7 @@
       ]
     },
     "2026-12-15": {
-      "present": 95,
+      "present": 96,
       "expected": 96,
       "resolutionMinutes": 15,
       "series": {
@@ -23249,6 +23259,8 @@
         "currency": "EUR",
         "unit": "MWH",
         "seriesStartUtc": "2026-12-14T23:00:00.000Z",
+        "curveType": "A03",
+        "seriesEndUtc": "2026-12-15T23:00:00.000Z",
         "pointsTotalInSeries": 95
       },
       "points": [
@@ -23455,7 +23467,13 @@
           "sekKwh": 1.693725,
           "oreKwh": 169.373
         },
-        null,
+        {
+          "utc": "2026-12-15T06:15:00.000Z",
+          "time": "07:15",
+          "eurMwh": 150,
+          "sekKwh": 1.693725,
+          "oreKwh": 169.373
+        },
         {
           "utc": "2026-12-15T06:30:00.000Z",
           "time": "07:30",
