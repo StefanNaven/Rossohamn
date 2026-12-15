@@ -6,9 +6,11 @@
     "date": "2026-12-15",
     "resolutionMinutes": 15,
     "expected": 96,
-    "present": 95,
-    "updatedAt": "2026-12-15T10:00:26.027Z",
-    "historyUpdatedAt": "2026-12-15T10:00:26.008Z",
+    "present": 96,
+    "curveType": "A03",
+    "sourcePointCount": 95,
+    "updatedAt": "2026-12-15T11:59:38.574Z",
+    "historyUpdatedAt": "2026-12-15T11:59:38.543Z",
     "eursek": 11.2915,
     "eursekDate": "2026-12-14",
     "includesTransferFee": false
@@ -604,7 +606,13 @@
         "sekKwh": 1.693725,
         "oreKwh": 169.373
       },
-      null,
+      {
+        "utc": "2026-12-15T06:15:00.000Z",
+        "time": "07:15",
+        "eurMwh": 150,
+        "sekKwh": 1.693725,
+        "oreKwh": 169.373
+      },
       {
         "utc": "2026-12-15T06:30:00.000Z",
         "time": "07:30",
@@ -1068,7 +1076,7 @@
         "oreKwh": 106.942
       }
     ],
-    "missingCount": 1
+    "missingCount": 0
   },
   "extrapolated": {
     "method": "linear-internal-only",
@@ -1279,9 +1287,9 @@
       {
         "utc": "2026-12-15T06:15:00.000Z",
         "time": "07:15",
-        "eurMwh": 155.095,
-        "sekKwh": 1.751255,
-        "oreKwh": 175.126
+        "eurMwh": 150,
+        "sekKwh": 1.693725,
+        "oreKwh": 169.373
       },
       {
         "utc": "2026-12-15T06:30:00.000Z",
@@ -1776,7 +1784,7 @@
       false,
       false,
       false,
-      true,
+      false,
       false,
       false,
       false,
