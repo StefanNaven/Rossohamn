@@ -1,21 +1,25 @@
 {
-  "updatedAt": "2026-03-25 12:48",
+  "updatedAt": "2026-12-15 15:00",
   "source": {
     "provider": "stromstad.se",
     "type": "general-info-table"
   },
   "rows": [
     {
-      "ordinaryDay": "fredag 3 april",
-      "collectedDay": "skärtorsdag 2 april"
+      "ordinaryDay": "Onsdag 23/12",
+      "collectedDay": "Tisdag 22/12 eller Onsdag 23/12"
     },
     {
-      "ordinaryDay": "måndag 6 april",
-      "collectedDay": "tisdag 7 april"
+      "ordinaryDay": "Torsdag 24/12",
+      "collectedDay": "Onsdag 23/12"
     },
     {
-      "ordinaryDay": "tisdag 7 april",
-      "collectedDay": "tisdag 7 april eller onsdag 8 april"
+      "ordinaryDay": "Fredag 25/12",
+      "collectedDay": "Fredag 25/12 (extra körning)"
+    },
+    {
+      "ordinaryDay": "Onsdag 6/1",
+      "collectedDay": "Onsdag 6/1 eller Torsdag 7/1"
     }
   ]
 }
