@@ -5,11 +5,11 @@
     "timeZone": "Europe/Stockholm",
     "eursek": 11.2275,
     "eursekDate": "2026-12-31",
-    "updatedAt": "2026-12-31T18:00:21.017Z",
+    "updatedAt": "2027-01-01T12:30:21.557Z",
     "includesTransferFee": false,
     "request": {
-      "periodStart": "202612291500",
-      "periodEnd": "202701032100"
+      "periodStart": "202612300900",
+      "periodEnd": "202701041500"
     }
   },
   "days": {
@@ -21958,8 +21958,8 @@
       "expected": 96,
       "resolutionMinutes": 15,
       "series": {
-        "idx": 1,
-        "mRID": "2",
+        "idx": 0,
+        "mRID": "1",
         "currency": "EUR",
         "unit": "MWH",
         "seriesStartUtc": "2026-12-29T23:00:00.000Z",
@@ -22647,8 +22647,8 @@
       "expected": 96,
       "resolutionMinutes": 15,
       "series": {
-        "idx": 2,
-        "mRID": "3",
+        "idx": 1,
+        "mRID": "2",
         "currency": "EUR",
         "unit": "MWH",
         "seriesStartUtc": "2026-12-30T23:00:00.000Z",
@@ -23336,8 +23336,8 @@
       "expected": 96,
       "resolutionMinutes": 15,
       "series": {
-        "idx": 3,
-        "mRID": "4",
+        "idx": 2,
+        "mRID": "3",
         "currency": "EUR",
         "unit": "MWH",
         "seriesStartUtc": "2026-12-31T23:00:00.000Z",
